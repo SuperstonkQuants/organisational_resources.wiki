@@ -4,3 +4,4 @@ Here you will find resources to help understand and guide the workflow as well a
 
 ## The Quant Doctrine
 We strive to be as transparent as possible, this includes making tools and data open source and having produced material peer reviewed to ensure highest possible quality of said material.
+
