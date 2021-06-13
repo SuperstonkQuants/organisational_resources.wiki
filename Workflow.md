@@ -1,7 +1,9 @@
+====================================
+**THIS DOCUMENT IS A WORK IN PROGRESS, IMPROVEMENT SUGGESTIONS ALLWAYS WELCOME! ADD AN ISSUE OR CREATE A CARD IN _Projects_ FOR ANY SUGGESTIONS AND QUESTIONS ABOUT ANYTHING IN THIS REPO**
+====================================
+
 # SuperstonkQuants workflow
 How we work to answer questions and make information available.
-
-**THIS DOCUMENT IS A WORK IN PROGRESS, IMPROVEMENT SUGGESTIONS ALLWAYS WELCOME! ADD AN ISSUE OR CREATE A CARD IN _Projects_ FOR ANY SUGGESTIONS AND QUESTIONS ABOUT ANYTHING IN THIS REPO**
 
 Glossary available at the bottom of this document.
 
