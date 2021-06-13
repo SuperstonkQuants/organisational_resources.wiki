@@ -37,7 +37,8 @@ Setup/Create tools to acquire and process data.
     1. What data is needed?
     2. How should the data be represented?
     3. What needs explaining?
-    4. Take hints from scientific reporting
+    4. What evidence would debunk the result?
+    5. Take hints from scientific reporting
 2. Delegate tasks to Quant apes
     1. Gather data
     2. Process data
